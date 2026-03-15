@@ -1,0 +1,73 @@
+[
+    {
+        "layer": "bronze",
+        "table_name": "actor_detail_raw",
+        "row_count": 994136
+    },
+    {
+        "layer": "bronze",
+        "table_name": "actor_meta",
+        "row_count": 769929
+    },
+    {
+        "layer": "bronze",
+        "table_name": "gharchive_events",
+        "row_count": 3395925
+    },
+    {
+        "layer": "bronze",
+        "table_name": "repo_meta",
+        "row_count": 769929
+    },
+    {
+        "layer": "silver",
+        "table_name": "actor_detail_scd",
+        "row_count": 135425
+    },
+    {
+        "layer": "silver",
+        "table_name": "actor_master",
+        "row_count": 135598
+    },
+    {
+        "layer": "silver",
+        "table_name": "fork_events",
+        "row_count": 3242
+    },
+    {
+        "layer": "silver",
+        "table_name": "issues_events",
+        "row_count": 20638
+    },
+    {
+        "layer": "silver",
+        "table_name": "pull_request_events",
+        "row_count": 36466
+    },
+    {
+        "layer": "silver",
+        "table_name": "push_events",
+        "row_count": 434092
+    },
+    {
+        "layer": "silver",
+        "table_name": "repo_master",
+        "row_count": 176186,
+        "source_column": "ingested_at"
+    },
+    {
+        "layer": "silver",
+        "table_name": "watch_events",
+        "row_count": 16265
+    },
+    {
+        "layer": "gold",
+        "table_name": "repo_metrics_daily",
+        "row_count": 141074
+    },
+    {
+        "layer": "gold",
+        "table_name": "repo_metrics_hourly",
+        "row_count": 14060
+    }
+]
